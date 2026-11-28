@@ -1,7 +1,6 @@
 class Aiplam < Formula
   desc "Links AI playbook artifacts into the folders coding agents read them from"
   homepage "https://aiplam.arxila.io"
-  version "1.0.0"
   license "Apache-2.0"
 
   on_macos do
