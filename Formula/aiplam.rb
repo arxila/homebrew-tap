@@ -5,23 +5,23 @@ class Aiplam < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/arxila/aiplam/releases/download/v1.2.0/aiplam-1.2.0-darwin-arm64.tar.gz"
-      sha256 "c8faed482df861b12f2bd8712966796c1a09b7738813433d2917ba1c7710cb41"
+      url "https://github.com/arxila/aiplam/releases/download/v1.3.0/aiplam-1.3.0-darwin-arm64.tar.gz"
+      sha256 "20c297662dba20ebbd59ce13c3ec23803529881b100e01daef7c6b1b7fe71726"
     end
     on_intel do
-      url "https://github.com/arxila/aiplam/releases/download/v1.2.0/aiplam-1.2.0-darwin-amd64.tar.gz"
-      sha256 "0957ef7fcd8c7aad46eef6ddaebd2d9368e7511263526dce8f1aa1d78cdce8dc"
+      url "https://github.com/arxila/aiplam/releases/download/v1.3.0/aiplam-1.3.0-darwin-amd64.tar.gz"
+      sha256 "7ba8100aa8d28a133f14a5db883b81bdce3ec4f62af67494d88d621ff9abfcd7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/arxila/aiplam/releases/download/v1.2.0/aiplam-1.2.0-linux-arm64.tar.gz"
-      sha256 "f16dc1f118530898ba1a118e792cae9278c0b54f53adedc40600a7c64f94fb15"
+      url "https://github.com/arxila/aiplam/releases/download/v1.3.0/aiplam-1.3.0-linux-arm64.tar.gz"
+      sha256 "756aa73e0e96d00779ce6e97896547b2e598dab21add6525e1db4ec46343cf54"
     end
     on_intel do
-      url "https://github.com/arxila/aiplam/releases/download/v1.2.0/aiplam-1.2.0-linux-amd64.tar.gz"
-      sha256 "a8bc63a7b4edd2168d1ce0a7b4b0a3c72ca6788a20d5b62f4ebc68854c41b135"
+      url "https://github.com/arxila/aiplam/releases/download/v1.3.0/aiplam-1.3.0-linux-amd64.tar.gz"
+      sha256 "1e0cd5bba3e4049602176265eb4f6a7f3819a7af80b0c3d32b284e000e849b9c"
     end
   end
 
